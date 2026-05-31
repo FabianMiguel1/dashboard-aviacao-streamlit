@@ -1,0 +1,12 @@
+Modelo,Fabricante,Ano,Passageiros,Alcance,Tipo
+Douglas DC-3,Douglas,1935,21,1600,Bimotor
+Boeing 707,Boeing,1958,141,9300,Quadrijato
+Concorde,Aerospatiale,1969,100,7200,Quadrijato Supersonico
+Boeing 747,Boeing,1969,366,13450,Quadrijato
+Airbus A320,Airbus,1987,150,6100,Bijato
+Boeing 777,Boeing,1994,396,15800,Bijato
+Airbus A380,Airbus,2005,525,15200,Quadrijato
+Embraer E195,Embraer,2006,118,4260,Bijato
+Airbus A350,Airbus,2013,325,15000,Bijato
+Airbus A321neo,Airbus,2017,244,7400,Bijato
+Boeing 777X,Boeing,2025,426,13500,Bijato
